@@ -1,101 +1,315 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <!--
-      This is the page head - it contains info the browser uses to display the page
-      You won't see what's in the head in the page
-      Scroll down to the body element for the page content
-    -->
-
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="https://glitch.com/favicon.ico" />
-
-    <!-- 
-      This is an HTML comment
-      You can write text in a comment and the content won't be visible in the page
-    -->
-
-    <title>Hello World!</title>
-
-    <!-- Meta tags for SEO and social sharing -->
-    <link rel="canonical" href="https://glitch-hello-website.glitch.me/" />
-    <meta
-      name="description"
-      content="A simple website, built with Glitch. Remix it to get your own."
-    />
-    <meta name="robots" content="index,follow" />
-    <meta property="og:title" content="Hello World!" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://glitch-hello-website.glitch.me/" />
-    <meta
-      property="og:description"
-      content="A simple website, built with Glitch. Remix it to get your own."
-    />
-    <meta
-      property="og:image"
-      content="https://cdn.glitch.com/605e2a51-d45f-4d87-a285-9410ad350515%2Fhello-website-social.png?v=1616712748147"
-    />
-    <meta name="twitter:card" content="summary" />
-
-    <!-- Import the webpage's stylesheet -->
-    <link rel="stylesheet" href="/style.css" />
-
-    <!-- Import the webpage's javascript file -->
-    <script src="/script.js" defer></script>
-  </head>
-  <body>
-    <!--
-      This is the body of the page
-      Look at the elements and see how they appear in the rendered page on the right
-      Each element is defined using tags, with < and > indicating where each one opens and closes
-      There are elements for sections of the page, images, text, and more
-      The elements include attributes referenced in the CSS for the page style
-    -->
-
-    <!-- The wrapper and content divs set margins and positioning -->
-    <div class="wrapper">
-      <div class="content" role="main">
-        <!-- This is the start of content for our page -->
-        <h1 class="title">Hello World!</h1>
-
-        <img
-          src="https://cdn.glitch.com/a9975ea6-8949-4bab-addb-8a95021dc2da%2Fillustration.svg?v=1618177344016"
-          class="illustration"
-          alt="Editor illustration"
-          title="Click the image!"
-        />
-        <!-- Instructions on using this project -->
-        <div class="instructions">
-          <h2>
-            Using this project
-          </h2>
-          <p>
-            This is the Glitch <strong>Hello Website</strong> project. You can
-            use it to build your own site. Check out README.md in the editor for
-            more info and next steps you can take!
-          </p>
-          <!-- ADD BUTTON HERE -->
-          
-          <!-- Once you've added the button from the readme, click it in the page -->
-          <!-- Check out the function in script.js to see how it works -->
-        </div>
-      </div>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookobzor📚</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Domine:wght@500&family=Satisfy&family=Signika:wght@500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Domine:wght@500&family=Satisfy&family=Signika:wght@500&family=Ubuntu:ital,wght@1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="parent-one">
+        <h1 class="heading-one">Bookobzor📚</h1>
     </div>
-    <!-- The footer holds our remix button — you can use it for structure or cut it out ✂ -->
-    <footer class="footer">
-      <div class="links"></div>
-      <a
-        class="btn--remix"
-        target="_top"
-        href="https://glitch.com/edit/#!/remix/glitch-hello-website"
-      >
-        <img
-          src="https://cdn.glitch.com/605e2a51-d45f-4d87-a285-9410ad350515%2FLogo_Color.svg?v=1618199565140"
-          alt=""
-        />
-        Remix on Glitch
-      </a>
-    </footer>
-  </body>
+    <nav class="parent-two">
+        <a href="oxana.html" class="link one" target="_blank">Обо мне</a>
+        <a href="#obzor" class="link">Обзоры книг</a>
+        <a href="#articles" class="link">Статьи</a>
+        <a href="#shops" class="link">Магазины</a>
+    </nav>
+    <div class="parent-three">
+        <video autoplay muted loop id="myvideo" playsinline>
+            <source src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/man.mp4?v=1648117209685" type="video/mp4">
+        </video>
+        <div class="parent-four">
+            <p class="par">"Не останавливайся на прочитанном!"</p>
+        </div>
+    </div>
+    <div class="input-container">
+        <input type="text" name="search" id="search" placeholder="Найти нужную книгу..." />
+    </div>
+    <div class="parent-five">
+        <h3 class="heading-two"><a name="obzor"></a>Обзоры книг</h3>
+    </div>
+    <h5>Современная проза</h5>
+    <div class="parent-six">
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/uve.jpg?v=1648117293211" alt="Вторая жизнь Уве" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Вторая жизнь Уве</h4>
+                    <p>Эта книга заставила меня и смеяться, и плакать. Трогательная и одновременно смешная история Уве Линдаля - человека с большим сердцем и тяжелым характером.
+                        Он любит правила и не любит дураков. И вот он решает свести счеты с жизнью, но результат выходит неожиданный.<br> Это первая книга Фредрика Бакмана, которую я прочла
+                        и влюбилась в его творчество.
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/stoun.jpg?v=1648117288389" alt="Рассечение Стоуна" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Рассечение Стоуна</h4>
+                    <p>Эта книга была для меня полной неожиданностью! История близнецов, рожденных при удивительных обстоятельствах в Адис-Абебе, сросшихся затылками, но разделенных. История их жизни и любви,
+а также Эфиопии, страны, о которой я знала очень мало до этой книги. Неспешное повествование, внимание к деталям, и в то же время сюжет, от которого невозможно оторваться.
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/Wind.jpg?v=1648117301175" alt="Бегущий за ветром>" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Бегущий за ветром</h4>
+                    <p>История о дружбе и любви, предательстве и верности, развернувшаяся на фоне довоенного Афганистана 1970-х годов. История отношений двух мальчишек, рожденных в спокойное время,
+                        но после переживших страшные события, захватившие их страну.<br> Для меня эта книга - открытие! <br>Книга - знакомство с культурой и историей Афганистана. <br>Книга, которую я рекомендую прочесть всем! 
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/glass.jpg?v=1648117106879" alt="Замок из стекла>" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Замок из стекла</h4>
+                    <p>Эта книга повергла меня в шок! Особенно потому, что она реальна. Это история жизни американской журналистки, написанная от первого лица.
+                    Вначале от лица девочки, которая в три года попала в больницу с ожогами, потому что сама готовила еду на газовой плите. Потом от лица подростка, которому приходилось вместо родителей заботиться
+                        о своих братьях и сестрах. И наконец, от лица успешной молодой женщины, которая наблюдает как её мать копается в мусорном баке, не потому, что у неё нет других
+                        вариантов, а потому что это её выбор. 
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <h5>Детская литература</h5>
+    <div class="parent-seven">
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/story.jpg?v=1648117281745" alt="Истории из Бедокурии" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Истории из Бедокурии</h4>
+                    <p>Чудесная книга из моего детства! Сказки непохожие ни какие другие! Герои, казалось бы, которых можно встретить в обычной жизни. Это и Петер-мямля, который ленится правильно 
+                        выговаривать слова, и Крыса, решившая вдруг подружится с человеком, и смелый Юрк, давший отпор незванным и опасным гостям. И многие другие! Они вам полюбятся, так же как
+                        и мне, и моим детям. Тут есть и волшебные чудеса, и просто человеческие отношения - дружба, любовь, семья. Обязательно к прочтению!
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/castle.jpg?v=1648117098574" alt="Заколдованный замок" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Заколдованный замок</h4>
+                    <p>Книги Эдит Несбит - это отдельный вид удовольствия! Английский неспешный быт, воспитанные и в то же время любознательные английские дети. И всю эту идиллию обязательно нарушает
+                        какое-нибудь волшебное создание или заколдованный предмет, который вдруг попадает в руки главных героев. Кто из нас не мечтал, когда-нибудь найти кольцо, исполняющее желание.
+                    <br>Но вот что за этим последует?  
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/windixy.jpg?v=1648117307467" alt="Спасибо, Уинн-Дикси" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Спасибо, Уинн-Дикси</h4>
+                    <p>Книга о дружбе девочки и собаки. Именно о друзьях, а не о хозяйке и питомце. О сложностях с которыми может столкнуться каждый ребенок, переехавший в новое место
+                        и расставшийся со своим привычным миром. Как найти своё место, как найти новых друзей? Это же так часто случается. Но Кейт ДиКамилло умеет рассказать историю. Её книги
+                        о детях и для детей. Но и взрослые найдут много интересного и поучительного для себя. 
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/grany.jpg?v=1648117112424" alt="Папа, мама, бабушка, восемь детей и грузовик" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Папа, мама, бабушка, восемь детей и грузовик</h4>
+                    <p>Наверное эту книгу надо было прочесть в детстве, тогда бы были другие впечатления. Но наше знакомство с ней состоялось, когда читала своим детям. Им понравилась эта веселая
+                        история о дружной семейке и их приключениях. Я же возможно избалована хорошими детскими книгами, поэтому мне сложно писать отзыв. Но прочесть всё же стоит, хотя бы из-за 
+                        легкого слога и знакомства с буднями может не совсем обычной норвежской семьи.
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <h5>Фантастика и фэнтази</h5>
+    <div class="parent-seven">
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/bones.jpg?v=1648117035578" alt="Тень и кость" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Тень и кость</h4>
+                    <p>Как же мне последнее время сложно найти интересное фэнтези. Эта трилогия достойна упоминания! Мир гришей, созданный израильской писательницей Ли Бардуго не похож ни на какой другой.
+                        Приключения, любовь, утрата - здесь есть всё. Герои живые и неоднозначные. Один Дарклинг чего стоит. <br>Любителям необычных миров читать обязательно!
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/king.jpg?v=1648117125684" alt="11.22.63" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>11.22.63</h4>
+                    <p>Моя любимая книга Стивена Кинга! <br> Когда читала, ловила себя на мысли, как хорошо, что она такая длинная, ведь я не хочу, чтобы она заканчивалась. Школьный учитель неожиданно
+                        получает возможность попасть в 1963 год, в определенный день, в определенное место. И что же он решает сделать? Конечно спасти президента Кеннеди. Это основная идея, но Кинг мастер
+                        раскрывать персонажей, их характер, показывать глубину их отношений. И конечно, здесь не обошлось без фирменного стиля Короля Ужасов - убийства, кровь и сумасшедшие люди. 
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/island.jpg?v=1648117117922" alt="Крысиный остров" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Крысиный остров</h4>
+                    <p>Необычный сборник рассказов и повестей от мастера детективного жанра Ю Нёсбе. Необычен он своей постапокалиптической тематикой. Захватывающие сюжеты и непредсказуемые финалы
+всех без исключения произведений в составе сборника покорили моё сердце. Каждый рассказ или повесть не похожи один на другой, но всех их объединяет тема выживания людей в новом сложившемся мире. А уж как кто 
+приспосабливается и остаётся ли при этом Человеком - это главный вопрос поднимаемый автором. 
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/city.jpg?v=1648117102246" alt="Трилогия Дэвабада" class="book">
+                </div>
+                <div class="flip-card-back">
+                    <h4>Трилогия Дэвабада</h4>
+                    <p>О дивный Восток! Загадочный край! <br>Так и крутилось у меня в голове при чтении этой фэнтезийной трилогии. Обычный на первый взгляд сюжет - главная героиня попадает в чужой мир. 
+Она обладает определенными способностями и в этом мире у неё своё предназначение. Но Шеннон Чакраборти удалось создать неповторимую вселенную с ифритами, демонами и 
+неведомыми чудовищами, основываясь на арабской мифологии и мусульманской культуре. А главное её персонажи такие живые, что в них влюбляешься, им сопереживаешь. 
+                    </p>
+                </div>
+            </div>
+            <table>
+                <tr>
+                    <th>Мой рейтинг</th>
+                    <td>⭐⭐⭐⭐⭐</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <div class="parent-five">
+        <h3 class="heading-two"><a name="articles"></a>Статьи</h3>
+    </div>
+    <ul class="list">
+        <li><a href="https://rsv.ru/blog/bumazhnye-knigi-protiv-elektronnyh-chto-vybrat/#:~:text=%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%B2%20%D0%B3%D0%B0%D0%B4%D0%B6%D0%B5%D1%82%D0%B5.-,%D0%9F%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0%20%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F,%D1%87%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8F%2C%20%D1%87%D0%B5%D0%BC%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8." target="_blank" class="about">Бумажные книги против электронных: что выбрать?</a></li>
+        <li><a href="https://mel.fm/blog/alikhan-dinayev/63182-10-neskuchnykh-sposobov-kak-uvlech-detey-chteniyem" target="_blank" class="about">Как увлечь детей чтением?</a></li>
+    </ul>
+    <div class="parent-five">
+        <h3 class="heading-two"><a name="shops"></a>Магазины</h3>
+    </div>
+    <div class="parent-eight">
+        <a href="https://www.labirint.ru/" target="_blank"><button class="btn">Лабиринт</button></a>
+        <a href="https://www.chitai-gorod.ru/"><button class="btn">Читай-город</button></a>
+        <a href="https://www.wildberries.ru/catalog/knigi"><button class="btn">Wildberrys</button></a>
+    </div>
+    <div class="parent-nine">    
+        <h5 class="heading-five">Вступить в клуб единомышленников:</h5>
+        <p class="text">Оставь свои данные и я добавлю тебя в группу, где мы обсуждаем и рекомендуем друг другу хорошие книги)))</p>
+    </div>
+    <form class="anketa">
+        <label class="name">Имя</label>
+        <input type="text" placeholder="Введи имя">
+        <label class="name">Email</label>
+        <input type="email" placeholder="Твой Email">
+    </form>
+    <script src="script.js"></script>
+</body>
 </html>

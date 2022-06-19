@@ -1,184 +1,405 @@
-/******************************************************************************
-START Glitch hello-app default styles
-
-The styles in this section do some minimal CSS resets, set default fonts and 
-colors, and handle the layout for our footer and "Remix on Glitch" button. If
-you're new to CSS they may seem a little complicated, but you can scroll down
-to this section's matching END comment to see page-specific styles.
-******************************************************************************/
-
-
-/* 
-  The style rules specify elements by type and by attributes such as class and ID
-  Each section indicates an element or elements, then lists the style properties to apply
-  See if you can cross-reference the rules in this file with the elements in index.html
-*/
-
-/* Our default values set as CSS variables */
-:root {
-  --color-bg: #69F7BE;
-  --color-text-main: #000000;
-  --color-primary: #FFFF00;
-  --wrapper-height: 87vh;
-  --image-max-width: 300px;
-  --image-margin: 3rem;
-  --font-family: "HK Grotesk";
-  --font-family-header: "HK Grotesk";
-}
-
-/* Basic page style resets */
-* {
-  box-sizing: border-box;
-}
-[hidden] {
-  display: none !important;
-}
-
-/* Import fonts */
-@font-face {
-  font-family: HK Grotesk;
-  src: url("https://cdn.glitch.me/605e2a51-d45f-4d87-a285-9410ad350515%2FHKGrotesk-Regular.otf?v=1603136326027")
-    format("opentype");
-}
-@font-face {
-  font-family: HK Grotesk;
-  font-weight: bold;
-  src: url("https://cdn.glitch.me/605e2a51-d45f-4d87-a285-9410ad350515%2FHKGrotesk-Bold.otf?v=1603136323437")
-    format("opentype");
-}
-
-/* Our remix on glitch button */
-.btn--remix {
-  font-family: HK Grotesk;
-  padding: 0.75rem 1rem;
-  font-size: 1.1rem;
-  line-height: 1rem;
-  font-weight: 500;
-  height: 2.75rem;
-  align-items: center;
-  cursor: pointer;
-  background: #FFFFFF;
-  border: 1px solid #000000;
-  box-sizing: border-box;
-  border-radius: 4px;
-  text-decoration: none;
-  color: #000;
-  white-space: nowrap;
-  margin-left: auto;
-}
-.btn--remix img {
-  margin-right: 0.5rem;
-}
-.btn--remix:hover {
-  background-color: #D0FFF1;
-}
-
-/* Navigation grid */
-.footer {
-  display: flex;
-  justify-content: space-between;
-  margin: 1rem auto 0;
-  padding: 1rem 0 0.75rem 0;
-  width: 100%;
-  flex-wrap: wrap;
-  border-top: 4px solid #fff;
-}
-
-.footer a:not(.btn--remix):link,
-a:not(.btn--remix):visited {
-  font-family: HK Grotesk;
-  font-style: normal;
-  font-weight: normal;
-  font-size: 1.1rem;
-  color: #000;
-  text-decoration: none;
-  border-style: none;
-}
-.footer a:hover {
-  background: var(--color-primary);
-}
-
-.footer .links {
-  padding: 0.5rem 1rem 1.5rem;
-  white-space: nowrap;
-}
-
-.divider {
-  padding: 0 1rem;
-}
-/******************************************************************************
-END Glitch hello-app default styles
-******************************************************************************/
-
 body {
-  font-family: HK Grotesk;
-  background-color: var(--color-bg);
+    background-color: #f6e7d8;
+}
+.parent-one {
+    display: flex;
+    justify-content: center;
+}
+.heading-one {
+    font-family: "Signika", sans-serif;
+    font-size: 60px;
+    color: #874356;
+    text-transform: uppercase;
+}
+.parent-three {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #bb9981;
+    margin-left: 0;
+}
+.par {
+    font-family: "Satisfy", cursive;
+    font-size: 50px;
+    color: #874356;
+    margin-left: 20px;
+}
+#myvideo {
+    width: 900px;
+    height: 400px;
+}
+.parent-two {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    background-color: #ad8b73;
+}
+.link {
+    padding: 20px;
+    text-decoration: none;
+    font-family: "Signika", sans-serif;
+    color: #534340;
+    text-transform: uppercase;
+    font-size: 30px;
+}
+.link:hover {
+    background-color: #e3caa5;
+}
+.one {
+    margin-right: auto;
+}
+.parent-four {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.parent-five {
+    display: flex;
+    justify-content: center;
+}
+.heading-two {
+    font-family: "Signika", sans-serif;
+    font-size: 40px;
+    color: #874356;
+    text-transform: uppercase;
+}
+h5, h4 {
+    font-family: "Signika", sans-serif;
+    font-size: 25px;
+    color: #630606;
+}
+.parent-six {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+.parent-seven {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.list {
+    display: flex;
+    flex-direction: column;
+}
+.about {
+    font-family: "Satisfy", cursive;
+    font-size: 20px;
+    color: #534340;
+}
+.parent-eight {
+    display: flex;
+    justify-content: space-evenly;
+}
+.btn {
+    font-family: "Signika", sans-serif;
+    font-size: 25px;
+    color: #630606;
+    background-color: #eca6a6;
+    padding: 20px;
+    border: none;
+}
+.btn:hover {
+    background-color: #e3caa5;
+    cursor: pointer;
+}
+tr,
+th {
+    font-family: "Signika", sans-serif;
+    font-size: 15px;
+    color: #361500;
+}
+.parent-nine {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.anketa {
+    display: flex;
+    flex-direction: column;
+}
+.name {
+    padding: 10px;
+    margin-right: auto;
+    font-family: "Signika", sans-serif;
+    font-size: 15px;
+    color: #603601;
+    border: none;
+}
+.heading-five {
+    font-family: "Signika", sans-serif;
+    font-size: 25px;
+    color: #874356;
+}
+.text {
+    font-family: "Signika", sans-serif;
+    font-size: 15px;
+    color: #603601;
 }
 
-/* Page structure */
-.wrapper {
-  min-height: var(--wrapper-height);
-  display: grid;
-  place-items: center;
-  margin: 0 1rem;
+.book {
+    width: 300px;
 }
-.content {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+.flip-card {
+    background-color: #e2dea9;
+    width: 300px;
+    height: 450px;
+    border: 1px solid #f1f1f1;
+    perspective: 1000px;
 }
-
-/* Very light scaling for our illustration */
-.title {
-  color: #2800FF;
-  font-family: HK Grotesk;
-  font-style: normal;
-  font-weight: bold;
-  font-size: 100px;
-  line-height: 105%;
-  margin: 0;
+.flip-card-inner {
+    position: relative;
+    width: 300px;
+    height: 450px;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
 }
-
-/* Very light scaling for our illustration */
-.illustration {
-  max-width: 100%;
-  max-height: var(--image-max-width);
-  margin-top: var(--image-margin);
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
 }
-
-/* Instructions */
-.instructions {
-  margin: 1rem auto 0;
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 300px;
+    height: 450px;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
 }
-
-/* Button - Add it from the README instructions */
-button,
-input {
-  font-family: inherit;
-  font-size: 100%;
-  background: #FFFFFF;
-  border: 1px solid #000000;
-  box-sizing: border-box;
-  border-radius: 4px;
-  padding: 0.5rem 1rem;
-  transition: 500ms;
+.flip-card-back {
+    background-color: #e2dea9;
+    transform: rotateY(180deg);
+    font-family: 'Ubuntu', sans-serif;
+    color: #534340;
 }
 
-/* Subheading */
-h2 {
-  color: #2800FF;
+.body-oxana {
+    background-image: url(https://cdn.glitch.global/0ff94787-74cd-4768-a1b8-0330fa6d56aa/background.jpg?v=1648116899047);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.oxana-foto {
+    width: 500px;
+}
+.heading-oxana {
+    font-family: "Signika", sans-serif;
+    font-size: 30px;
+    color: #630606;
+}
+.parent-oxana {
+    display: flex;
+    flex-wrap: wrap;
+}
+.par-oxana {
+    margin-left: 20px;
+    font-family: 'Ubuntu', sans-serif;
+    color: #630606;
+    margin-right: 600px;
+    margin-left: 50px;
+    margin-top: 100px;
+}
+.btn-oxana {
+    font-family: "Signika", sans-serif;
+    font-size: 15px;
+    color: #630606;
+    background-color: #eca6a6;
+    padding: 20px;
+    border: none;
+    margin-top: 50px;
+}
+.btn-oxana:hover {
+    background-color: #e3caa5;
+    cursor: pointer;
+}
+.input-container {
+    display: flex;
+}
+#search {
+    flex: 1;
+    padding: 10px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
 }
 
-/* Interactive image */
-.illustration:active {
-  transform: translateY(5px);
+
+
+@media all and (max-width: 1000px) {
+body {
+    background-color: #fffbe9;
+}
+.parent-four {
+    display: flex;
+    background-color: #bb9981;
+}
+.parent-two {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #ad8b73;
+}
+.parent-three {
+    display: flex;
+    justify-content: center;
+    }
+.oxana-foto {
+    width: 400px;
+    height: 400px;
+}
+.par-oxana {
+    margin-right: 100px;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+.btn-oxana {
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.parent-oxana {
+    display: flex;
+    justify-content: center;
+}
+.heading-oxana {
+    text-align: center;
+}
+#myvideo {
+    width: 100%;
+}
+.par {
+    font-size: 30px;
+    margin-left: 20px;
+}
+.flip-card {
+    margin-top: 30px;
+}
+h5 {
+    text-align: center;
+}
 }
 
-/* Button dip
-- Toggling this class on and off will move it down and up again
-- The button transition property above determines the speed of the translate (500ms)
-*/
-.dipped {
-  transform: translateY(5px);
+@media all and (max-width: 800px) {
+body {
+    background-color: #fffbe9;
+}
+    .parent-three {
+        display: flex;
+        justify-content: center;
+    }
+    .parent-four {
+        display: flex;
+        background-color: #bb9981;
+    }
+    .parent-two {
+        display: flex;
+        justify-content: space-evenly;
+        background-color: #ad8b73;
+    }
+    .oxana-foto {
+        width: 400px;
+        height: 400px;
+    }
+    .par-oxana {
+        margin-right: 100px;
+        margin-left: 50px;
+        margin-top: 10px;
+    }
+    .btn-oxana {
+        margin-top: 50px;
+        margin-left: 50px;
+    }
+    .parent-oxana {
+        display: flex;
+        justify-content: center;
+    }
+    .heading-oxana {
+        text-align: center;
+    }
+    .par {
+        font-size: 30px;
+        margin-left: 20px;
+    }
+    .flip-card {
+        margin-top: 30px;
+    }
+    h5 {
+        text-align: center;
+    }
+    #myvideo {
+        width: 100%;
+    }
+}
+
+@media all and (max-width: 500px) {
+    body {
+        background-color: #fffbe9;
+    }
+    .heading-one {
+        font-size: 45px;
+    }
+    .heading-two {
+        margin-left: 10px;
+    }
+    .parent-three {
+        display: flex;
+        justify-content: center;
+        margin-left: 0px;
+    }
+    .parent-four {
+        display: flex;
+    }
+    .parent-two {
+        display: flex;
+        justify-content: center;
+        background-color: #fffbe9;
+        margin-left: 0px;
+    }
+    .link {
+        padding: 20px;
+        font-size: 20px;
+    }
+    .one {
+        margin-right: 0;
+    }
+    .parent-six {
+        margin-left: 30px;
+    }
+    .parent-seven {
+        margin-left: 30px;
+    }
+    .oxana-foto {
+        width: 400px;
+        height: 400px;
+    }
+    .par-oxana {
+        margin-right: 100px;
+        margin-left: 30px;
+        margin-top: 10px;
+    }
+    .btn-oxana {
+        margin-top: 50px;
+        margin-left: 50px;
+    }
+    .parent-oxana {
+        display: flex;
+        justify-content: center;
+    }
+    .heading-oxana {
+        text-align: center;
+    }
+    #myvideo {
+        width: 100%;
+    }
+    .parent-one {
+        margin-left: 30px;
+    }
+    .parent-eight {
+        margin-left: 0px;
+    }
+    .btn {
+        font-size: 15px;
+    }
+    h5 {
+        margin-left: 30px;
+    }
+    .anketa {
+        margin-left: 0px;
+    }
 }
